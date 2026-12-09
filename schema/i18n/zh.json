@@ -1,0 +1,7 @@
+{
+  "plugin.eurodns-dns.name": "EuroDNS",
+  "plugin.eurodns-dns.description": "通过 EuroDNS 完成 ACME DNS-01 验证。",
+  "plugin.eurodns-dns.access.appId": "应用 ID",
+  "plugin.eurodns-dns.access.apiKey": "API 密钥",
+  "plugin.eurodns-dns.config.httpTimeout": "HTTP 超时"
+}

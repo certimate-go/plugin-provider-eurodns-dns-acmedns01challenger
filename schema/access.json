@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "eurodns-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "appId",
+        "valueType": "text",
+        "labelKey": "plugin.eurodns-dns.access.appId",
+        "required": true
+      },
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.eurodns-dns.access.apiKey",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}

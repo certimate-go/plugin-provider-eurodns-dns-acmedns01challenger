@@ -1,0 +1,7 @@
+{
+  "plugin.eurodns-dns.name": "EuroDNS",
+  "plugin.eurodns-dns.description": "ACME DNS-01 via EuroDNS.",
+  "plugin.eurodns-dns.access.appId": "Application ID",
+  "plugin.eurodns-dns.access.apiKey": "API key",
+  "plugin.eurodns-dns.config.httpTimeout": "API request timeout in seconds"
+}
